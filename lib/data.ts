@@ -57,10 +57,10 @@ export const products: Product[] = [
     index: "P-01",
     name: "LLM APA",
     status: "in-development",
-    tagline: "Incoming project — specifics to be announced.",
+    tagline: "Arabic LLMs — bridging graphemes and phonemes with an agentic pipeline.",
     description:
-      "A new LLM-powered product currently in development. Technical details, scope, and launch notes will be published here.",
-    tags: ["LLM", "Agents", "In development"],
+      "Developing large language model methods for Arabic that bridge the gap between graphemes and phonemes, coupled with an agentic system that orchestrates the pipeline. In active development with Zahraa Hashemi.",
+    tags: ["LLM", "Arabic NLP", "Agents"],
     featured: true,
   },
   {
@@ -163,7 +163,7 @@ export const articles: Article[] = [
 
 export const education = [
   {
-    period: "2023 — present",
+    period: "2023 — 2026",
     degree: "M.Sc. Computational Science",
     school: "American University of Beirut",
     note: "Optimization, GPU computing, statistical learning, finite elements, vortex methods.",
@@ -184,19 +184,19 @@ export const education = [
 
 export const experience = [
   {
-    period: "2025 — present",
+    period: "2025 — 2026",
     role: "Graduate Research Assistant",
     org: "Microflows & Microscale Heat Transfer Lab, AUB",
     note: "Numerical modeling of microscale flow and heat-transfer systems.",
   },
   {
-    period: "2024 — present",
+    period: "2024 — 2026",
     role: "MITgcm Simulations of Atmosphere–Ocean Dynamics",
     org: "Research project",
     note: "Simulation workflows and numerical experiments in climate dynamics.",
   },
   {
-    period: "2024 — present",
+    period: "2024 — 2026",
     role: "Vortex-in-Cell QGSW on the Sphere",
     org: "M.Sc. research",
     note: "Computational modeling of quasi-geostrophic shallow-water equations over spherical geometry.",
@@ -227,8 +227,9 @@ export const projects = [
 ];
 
 export const skills = [
+  { group: "AI / ML", items: ["LLMs", "RAG", "Agentic systems", "Prompt engineering", "PyTorch", "scikit-learn", "Hugging Face"] },
   { group: "Languages", items: ["Python", "Julia", "Fortran", "C/C++", "MATLAB", "R"] },
-  { group: "HPC", items: ["CUDA", "Slurm", "MPI basics", "Profiling"] },
-  { group: "Scientific", items: ["MITgcm", "FreeFem++", "FEM", "Vortex methods", "Data assimilation"] },
-  { group: "Tooling", items: ["LLM/RAG", "Git", "LaTeX", "Linux"] },
+  { group: "HPC", items: ["CUDA", "Slurm", "GPU computing", "Profiling"] },
+  { group: "Scientific", items: ["NumPy", "SciPy", "pandas", "MITgcm", "FreeFem++", "FEM", "Vortex methods", "Data assimilation"] },
+  { group: "Tooling", items: ["Git", "LaTeX", "Linux"] },
 ];

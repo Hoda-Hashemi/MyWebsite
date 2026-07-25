@@ -94,9 +94,10 @@ export default function HomePage() {
                     LLM <span className="text-accent">APA</span>
                   </h2>
                   <p className="mt-5 max-w-lg text-base leading-relaxed text-muted">
-                    A new LLM-powered product, currently in development.
-                    Specifics are under wraps — architecture notes and a launch
-                    breakdown will be published here first.
+                    Arabic LLMs that bridge the gap between graphemes and
+                    phonemes, coupled with an agentic system that orchestrates
+                    the pipeline. In active development — architecture notes and
+                    a launch breakdown will be published here first.
                   </p>
                   <div className="mt-8 flex flex-wrap gap-3">
                     <Link href="/projects/" className="btn btn-primary">
