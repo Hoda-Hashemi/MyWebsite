@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import { nav } from "@/lib/site";
+import { nav, site } from "@/lib/site";
 import { Logo } from "@/components/Logo";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
@@ -52,7 +52,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <ThemeToggle />
           <a
-            href="/assets/CV_HodaHashemi.pdf"
+            href={site.cvPdf}
             download
             className="btn btn-primary hidden h-9 px-4 text-[0.82rem] md:inline-flex"
           >
@@ -109,7 +109,7 @@ export function Header() {
                 </motion.div>
               ))}
               <a
-                href="/assets/CV_HodaHashemi.pdf"
+                href={site.cvPdf}
                 download
                 className="btn btn-primary mt-3"
               >

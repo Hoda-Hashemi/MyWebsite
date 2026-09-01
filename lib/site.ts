@@ -3,7 +3,7 @@ export const site = {
   role: "Computational Physicist",
   url: "https://hodahashemi.com",
   description:
-    "Computational physicist working on ocean dynamics, numerical modeling, and GPU computing — QGSW theory, MITgcm systems, CUDA/HPC, and LLM tooling for scientific code.",
+    "Computational scientist working on ocean dynamics, numerical modeling, GPU computing, MITgcm verification, TRSWE/PIC thesis work, and LLM tooling for scientific code.",
   email: "hodamhashemi@gmail.com",
   academicEmail: "hmh85@mail.aub.edu",
   github: "https://github.com/Hoda-Hashemi",

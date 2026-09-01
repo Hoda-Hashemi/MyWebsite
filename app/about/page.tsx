@@ -7,7 +7,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About & CV",
   description:
-    "Hoda Hashemi — computational physicist at AUB. M.Sc. Computational Science, B.Sc. Theoretical Physics. Ocean dynamics, numerical modeling, CUDA/HPC.",
+    "Hoda Hashemi — computational scientist at AUB. M.Sc. Computational Science, B.Sc. Theoretical Physics. Ocean dynamics, MITgcm, TRSWE/PIC, CUDA/HPC, and LLM systems.",
 };
 
 function TimelineSection({
@@ -69,7 +69,7 @@ export default function AboutPage() {
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted">
             My work sits where continuous physics meets discrete computation:
             translating the equations of geophysical flow into stable, fast,
-            inspectable numerical systems — and building the tools that make
+            inspectable numerical systems - and building the tools that make
             those systems easier to drive.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

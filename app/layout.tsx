@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "computational physics",
     "ocean dynamics",
     "numerical modeling",
+    "TRSWE",
     "QGSW",
     "MITgcm",
     "CUDA",
@@ -80,6 +81,7 @@ const personLd = {
   knowsAbout: [
     "Computational physics",
     "Ocean dynamics",
+    "Thermal rotating shallow-water equations",
     "Quasi-geostrophic shallow-water equations",
     "MITgcm",
     "CUDA",

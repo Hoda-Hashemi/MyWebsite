@@ -7,7 +7,7 @@ import { articles } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Articles & Lectures",
   description:
-    "Lecture notes and guides by Hoda Hashemi — Navier-Stokes, shallow-water equations, QGSW theory, and practical MITgcm walkthroughs.",
+    "Lecture notes, guides, and result dashboards by Hoda Hashemi — Navier-Stokes, shallow-water equations, QGSW theory, MITgcm walkthroughs, and verification results.",
 };
 
 export default function ArticlesPage() {

@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Projects and products by Hoda Hashemi — LLM APA (in process), agentic MITgcm tooling, QGSW solvers, and CUDA implementations.",
+    "Projects and products by Hoda Hashemi — LLM APA, MITgcm verification results, agentic MITgcm tooling, TRSWE/PIC thesis work, and CUDA implementations.",
 };
 
 const statusMeta = {
